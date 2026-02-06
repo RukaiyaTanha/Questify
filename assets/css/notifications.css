@@ -1,0 +1,83 @@
+/* notifications.css */
+
+/* Main header */
+.main-content h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #1a73e8;
+}
+
+/* Notifications list */
+.notifications-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.notifications-list li {
+    background: #fff;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    flex-wrap: wrap;
+}
+
+.notifications-list li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* Unread notifications */
+.notifications-list li.unread {
+    border-left: 4px solid #1a73e8;
+    background: #e8f0fe;
+}
+
+/* Notification text */
+.notifications-list li span {
+    font-weight: 500;
+    color: #333;
+    flex: 1 1 auto;
+}
+
+/* Timestamp */
+.notifications-list li small {
+    color: #666;
+    font-size: 13px;
+    margin-left: 10px;
+    flex-shrink: 0;
+}
+
+/* Mark as Read link */
+.notifications-list li a {
+    text-decoration: none;
+    color: #1a73e8;
+    font-weight: 600;
+    margin-left: 15px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: rgba(26, 115, 232, 0.1);
+    transition: background 0.3s, transform 0.2s;
+}
+
+.notifications-list li a:hover {
+    background: rgba(26, 115, 232, 0.2);
+    transform: translateY(-1px);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .notifications-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .notifications-list li small,
+    .notifications-list li a {
+        margin-left: 0;
+        margin-top: 8px;
+    }
+}

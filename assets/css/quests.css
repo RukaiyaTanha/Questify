@@ -1,0 +1,87 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.quests-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.quests-container h1 {
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.quests-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.quest-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.quest-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.quest-card h3 {
+    margin-top: 0;
+    color: #007BFF;
+}
+
+.quest-card p {
+    margin: 8px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.quest-card .difficulty {
+    font-weight: bold;
+    color: #d9534f; /* red for difficulty */
+}
+
+.quest-card .created-at {
+    font-size: 12px;
+    color: #888;
+}
+
+.quest-card a {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    background: #007BFF;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.quest-card a:hover {
+    background: #0056b3;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    color: #007BFF;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}

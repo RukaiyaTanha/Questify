@@ -1,0 +1,197 @@
+/* Reset & Base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #1a73e8;
+}
+
+a:hover {
+    color: #1558b0;
+}
+
+/* Dashboard Container */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #1f2937;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    text-align: center;
+    padding: 13.5px;
+    border-bottom: 1px solid #374151;
+}
+
+.brand h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.sidebar-menu {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sidebar-menu li {
+    margin: 10px 0;
+}
+
+.sidebar-menu li a {
+    display: block;
+    padding: 12px 20px;
+    color: #cbd5e1;
+    transition: 0.3s;
+    border-left: 4px solid transparent;
+}
+
+.sidebar-menu li a.active,
+.sidebar-menu li a:hover {
+    background: #374151;
+    color: #fff;
+    border-left: 4px solid #1a73e8;
+}
+.sidebar-menu li {
+    position: relative;
+}
+
+.sidebar-menu li .badge {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Quest List */
+.quest-list {
+    margin-top: 30px;
+}
+
+.quests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.quest-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.quest-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.quest-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.quest-card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.quest-card a {
+    font-weight: bold;
+}
+/* ===== Layout wrapper ===== */
+.content-wrapper{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #f4f6f9;
+}
+
+/* ===== Topbar ===== */
+.topbar{
+    height: 60px;
+    background: #ffffff;
+    border-bottom: 1px solid #e3e6ea;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; /* push content to right */
+    padding: 0 24px;
+}
+
+.topbar-right{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.user-name{
+    font-size: 14px;
+    color: #555;
+}
+
+.topbar-btn{
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #f0f2f5;
+    color: #333;
+}
+
+.topbar-btn:hover{
+    background: #e2e6ea;
+}
+
+.topbar-btn.logout{
+    background: #ffeaea;
+    color: #c0392b;
+}
+
+.topbar-btn.logout:hover{
+    background: #ffd6d6;
+}
+
+/* ===== Main content spacing fix ===== */
+.main-content{
+    padding: 24px;
+    overflow-y: auto;
+}

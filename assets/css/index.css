@@ -1,0 +1,175 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Topbar */
+.topbar {
+    width: 100%;
+    background: #b3cef1;
+    padding: 15px 0;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.topbar .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.topbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.topbar nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.topbar nav a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.topbar nav a.signup {
+    background: #fff;
+    color: #1a73e8;
+}
+
+.topbar nav a.signup:hover {
+    background: #e0e0e0;
+}
+
+/* Hero Section */
+/* Hero Section with soft animated gradient + floating bubbles */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    text-align: center;
+    padding-top: 60px; /* space for fixed topbar */
+    position: relative;
+    overflow: hidden;
+
+    /* Soft pastel gradient including purple, static */
+    background: linear-gradient(120deg, #a1c4fd, #c2e9fb, #d9b3ff, #e0f7fa, #d0f0fd);
+    /* Smooth appearance with subtle transition */
+    transition: background 1s ease-in-out;
+}
+
+/* Typing animation for hero paragraph */
+.hero p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.5;
+    color: #333;
+
+    /* Make text appear like typing */
+    overflow: hidden;       /* hide overflowing text */
+    white-space: nowrap;    /* prevent line breaks */
+    border-right: 3px solid #1a73e8; /* cursor */
+    width: 0;               /* start from zero */
+    animation: typing 5s steps(80, end) forwards, blink 0.7s step-end infinite;
+}
+
+/* Typing keyframes */
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+/* Cursor blink */
+@keyframes blink {
+    0%, 100% { border-color: transparent; }
+    50% { border-color: #1a73e8; }
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    color: #1a73e8; /* fallback if gradient fails */
+}
+
+.hero-content p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.5;
+    color: #555; /* slightly lighter for description */
+}
+
+/* Buttons */
+.hero-buttons .btn.big {
+    background: #1a73e8; /* blue button */
+    color: #fff;
+}
+
+.hero-buttons .btn.big:hover {
+    transform: translateY(-3px);
+    background: #1558b0;
+}
+
+.hero-buttons .btn.big.outline {
+    border: 2px solid #1a73e8;
+    background: transparent;
+    color: #1a73e8;
+}
+
+.hero-buttons .btn.big.outline:hover {
+    background: rgba(26,115,232,0.1);
+}
+
+
+.animated-text {
+    font-size: 64px;
+    font-weight: bold;
+    text-transform: uppercase;
+    
+    background: linear-gradient(90deg, #ffea00, #ff5722, #00bcd4, #ffea00);
+    background-size: 300% 300%; /* make the gradient bigger so animation moves */
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
+    animation: gradientMove 5s linear infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    .hero-content p {
+        font-size: 18px;
+    }
+    .hero-buttons .btn {
+        padding: 12px 20px;
+        font-size: 16px;
+    }
+}
